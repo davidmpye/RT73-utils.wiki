@@ -34,14 +34,16 @@ There are a few settings in different sections which need to be set to make it w
 Meanings:
 
 
-Zone/Channel IDs: If these are set to 65535, this DMR 'channel' will send its' data on the currently tuned channel. If a different Zone/Channel ID is specified, the radio will tune from the current channel to that one, send the update, then retune back.
+* Zone/Channel IDs: If these are set to 65535, this DMR 'channel' will send its' data on the currently tuned channel. If a different Zone/Channel ID is specified, the radio will tune from the current channel to that one, send the update, then retune back.
 
-Call Type - PRIVATE or GROUP.
-Report Slot - TS1, TS2, or CURRENT 
-PTT - ON, or OFF - whether this 'channel' will transmit (ie whether it's enabled or not)
-APRS TG: the DMR ID that the data will be sent 'to'.
+* Call Type - PRIVATE or GROUP.
+* Report Slot - TS1, TS2, or CURRENT 
+* PTT - ON, or OFF - whether this 'channel' will transmit (ie whether it's enabled or not)
+* APRS TG: the DMR ID that the data will be sent 'to'.
 
-So for the above, I have specified: The updates will be sent on the current tuned channel, to the UK Brandmeister APRS talkgroup, as a private call, and will go out on TS2 (regardless of what TS the current channel is set to).  This is pretty reasonable for a Brandmeister DMR-APRS update.
+So for the above, I have specified: 
+
+The updates will be sent on the current tuned channel, to the UK Brandmeister APRS talkgroup, as a private call, and will go out on TS2 (regardless of what TS the current channel is set to).  This is pretty reasonable for a Brandmeister DMR-APRS update.
 
 ### Under Zones/Channels:
 

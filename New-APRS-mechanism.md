@@ -49,7 +49,8 @@ The updates will be sent on the current tuned channel, to the UK Brandmeister AP
 
 For each channel you want APRS updates to go to, there is now a new attribute under that channel, called "APRS Channel"
 
-It is set to a number between 0-8, which specifies which of the above-defined 'DMR APRS channels' the update will go out on. 
-0 - no DMR update will be sent.
-1-8 - those DMR-APRS channel settings will apply to this channel
+It is set to a number between 0-8, which specifies which of the above-defined 'DMR APRS channels' the update will go out on.   THey are 'numbered' in the order they are listed in the JSON file, being 1-8.
+
+0 - no APRS or DMR-APRS update will be sent.
+1-8 - specified DMR-APRS channel settings will apply to this channel
 9 - an analog APRS update will be sent. 

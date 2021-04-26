@@ -54,3 +54,8 @@ It is set to a number between 0-8, which specifies which of the above-defined 'D
 * 0 - no APRS or DMR-APRS update will be sent.
 * 1-8 - specified DMR-APRS channel settings will apply to this channel
 * 9 - an analog APRS update will be sent. 
+
+
+# For AX25-APRS:
+
+I havent written this yet!

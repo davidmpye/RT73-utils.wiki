@@ -6,6 +6,7 @@ There are a few settings in different sections which need to be set to make it w
 
 ## Under DMR Service:
 
+
         "GPS On/off": "On",
         "GPS Interval": 0, (disables 'OLD' mechanism')
         "GPS Channel group ID": 9, (Irrelevant, part of old mechanism)
@@ -15,7 +16,7 @@ There are a few settings in different sections which need to be set to make it w
 
 ## Under the APRS section:
 
-  "APRS": {
+        "APRS": {
         "Manual TX interval": 0,  
         "Auto TX interval": 60,
         "Beacon": "GPS_LOCATION",

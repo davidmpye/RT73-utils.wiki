@@ -33,6 +33,8 @@ There are a few settings in different sections which need to be set to make it w
 
 Meanings:
 
+* Auto TX interval: Updates every 60 seconds.
+* Beacon: Location sent will be the current GPS location. There is a way to send a fixed location, but I havent fully decoded it.
 
 * Zone/Channel IDs: If these are set to 65535, this DMR 'channel' will send its' data on the currently tuned channel. If a different Zone/Channel ID is specified, the radio will tune from the current channel to that one, send the update, then retune back.
 

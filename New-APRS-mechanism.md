@@ -7,7 +7,7 @@ There are a few settings in different sections which need to be set to make it w
 ## Under DMR Service:
 
 
-        "GPS On/off": "On",
+        "GPS On/off": "On", (Needs to be on otherwise gps receiver disabled)
         "GPS Interval": 0, (disables 'OLD' mechanism')
         "GPS Channel group ID": 9, (Irrelevant, part of old mechanism)
         "GPS Channel channel ID": 2 (Irrelevant, part of old mechanism)
@@ -26,7 +26,7 @@ There are a few settings in different sections which need to be set to make it w
                 "Zone ID": 65535,
                 "Channel ID": 65535,
                 "Call Type": "PRIVATE",
-                "PTT": "ON",
+                "PTT": "OFF",
                 "Report Slot": "TS2",
                 "APRS TG": 234999
             },
@@ -40,7 +40,7 @@ Meanings:
 
 * Call Type - PRIVATE or GROUP.
 * Report Slot - TS1, TS2, or CURRENT 
-* PTT - ON, or OFF - whether this 'channel' will transmit (ie whether it's enabled or not)
+* PTT - ON, or OFF - whether position data sent every time the radio is keyed up.
 * APRS TG: the DMR ID that the data will be sent 'to'.
 
 So for the above, I have specified: 
